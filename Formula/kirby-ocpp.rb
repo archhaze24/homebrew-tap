@@ -4,28 +4,28 @@
 class KirbyOcpp < Formula
   desc "OCPP 1.6J, 2.0.1 and 2.1 charge point emulator (kirby-ocpp) and central system (kirby-csms) for testing"
   homepage "https://github.com/archhaze24/kirby-ocpp"
-  version "0.8.0"
+  version "0.9.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/archhaze24/kirby-ocpp/releases/download/v0.8.0/kirby-ocpp-v0.8.0-aarch64-apple-darwin.tar.gz"
-      sha256 "3a4cb3cecdd32bc71a79e631d542bb1e13f19a94bfcab7c61a93093ef7a744c4"
+      url "https://github.com/archhaze24/kirby-ocpp/releases/download/v0.9.0/kirby-ocpp-v0.9.0-aarch64-apple-darwin.tar.gz"
+      sha256 "ee5f7ede2ea9137f0c54d611e2dadcb980a638b19b7b67e3b583b0e6ee8ea6a8"
     end
     on_intel do
-      url "https://github.com/archhaze24/kirby-ocpp/releases/download/v0.8.0/kirby-ocpp-v0.8.0-x86_64-apple-darwin.tar.gz"
-      sha256 "51b8fe6bea86634391549826c5e4e7ebf49216692e458e091b2c9a44d6e1790d"
+      url "https://github.com/archhaze24/kirby-ocpp/releases/download/v0.9.0/kirby-ocpp-v0.9.0-x86_64-apple-darwin.tar.gz"
+      sha256 "8a9c19893977b1c55c153922086cf25d2d8f4194b2804e9c32a96acaf564e2f3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/archhaze24/kirby-ocpp/releases/download/v0.8.0/kirby-ocpp-v0.8.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "7d300d971a6a41fcb3e6b7754b3bde4f6671d24da2b1776d1629bee3b4145664"
+      url "https://github.com/archhaze24/kirby-ocpp/releases/download/v0.9.0/kirby-ocpp-v0.9.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "078919280869397bb95dbbf48b52627e5fe6ca76595641ca1b8d974d0eb68474"
     end
     on_intel do
-      url "https://github.com/archhaze24/kirby-ocpp/releases/download/v0.8.0/kirby-ocpp-v0.8.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "3d24969969f8e3eabcc112b38113011b63847ff9f8d818cfe161a8abb9fee60b"
+      url "https://github.com/archhaze24/kirby-ocpp/releases/download/v0.9.0/kirby-ocpp-v0.9.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "a73e27e97edb4856feb1b8f4418de37eb76fb13248763928dfaecfa3125cf478"
     end
   end
 
