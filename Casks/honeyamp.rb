@@ -8,11 +8,11 @@
 cask "honeyamp" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.3.0"
-  sha256 arm:   "4b588a9b0606c80d08d752a6fe3638e1a7d379c5f610f313c6745267d2cbce0f",
-         intel: "7d717442d88716c40e93f42b564306953bf2d5e9176c344fb8317c2ce29e0640"
+  version "0.4.0"
+  sha256 arm:   "267ec416662ce7c92700b0c6220dc8999a977567fbf6df0daaa895058bb39a08",
+         intel: "6150f7c6d53a561b0e9062f6522fb01cad937c1c4bf27f5a9b4777ce4c874d80"
 
-  url "https://github.com/archhaze24/honeyamp/releases/download/v#{version}/honeyamp-#{version}-macos-#{arch}.zip"
+  url "https://github.com/archhaze24/honeyamp/releases/download/v#{version}/honeyamp-#{version}-macos-#{arch}.dmg"
   name "honeyamp"
   desc "Album-centric, keyboard-first music player"
   homepage "https://github.com/archhaze24/honeyamp"
