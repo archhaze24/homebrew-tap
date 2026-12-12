@@ -8,9 +8,9 @@
 cask "honeyamp" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.2.0"
-  sha256 arm:   "22f6cc56636bbf9fb7d38d00f4a3fa815ef70b2963361f70f35dac6ae050b048",
-         intel: "c38653f1555ce4cb165ac0cdc76c74b05167fbee752cd9007130047ddc6b38d2"
+  version "0.3.0"
+  sha256 arm:   "4b588a9b0606c80d08d752a6fe3638e1a7d379c5f610f313c6745267d2cbce0f",
+         intel: "7d717442d88716c40e93f42b564306953bf2d5e9176c344fb8317c2ce29e0640"
 
   url "https://github.com/archhaze24/honeyamp/releases/download/v#{version}/honeyamp-#{version}-macos-#{arch}.zip"
   name "honeyamp"
